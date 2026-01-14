@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>RYOU｜HOME</title>
+    <link rel="stylesheet" href="css.css"> 
+    <link rel="icon" href="rabbit.png" type="png">
+</head>
+<body>
+
+    <header>
+        <h1>P o r t f o l i o</h1>
+        <button class="hamburger" onclick="toggleMenu()">☰</button>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">ＨＯＭＥ</a></li>
+                <li><a href="about.html">ＡＢＯＵＴ</a></li>
+                <li><a href="works.html">ＷＯＲＫＳ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <picture>
+            <source media="(max-width: 400px)" srcset="https://via.placeholder.com/300x300?text=Mobile+Image">
+
+            <img src="MEE.png" alt="代表圖片" width="1000">
+        </picture>
+        
+        <p>歡迎光臨 ……！<br>這裡有一些藍藍白白的小東西</p>
+    </main>
+
+    <hr style="border: 0; border-top: 1px solid #ccc; margin: 30px 0;">
+
+    <footer>
+        <p>Ⓒ RYOU | PORTFOLIO ᴗ.ᴗ</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("nav-menu");
+            menu.classList.toggle("show");
+        }
+    </script>
+</body>
+</html>
